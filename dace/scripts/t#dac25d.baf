@@ -16,9 +16,6 @@ IF
     Global("T#DaceRomanceActive","GLOBAL",2)
 THEN
   RESPONSE #100
-    PlaySong(0)
-    PlaySound("t#d_fall")
     SetGlobal("T#DaceToBCheckTalk","GLOBAL",1)
-    MoveToObject(Player1)
-    Dialogue(Player1)
+    RealSetGlobalTimer("T#DaceToBCheckTalkTimer","GLOBAL",900)
 END

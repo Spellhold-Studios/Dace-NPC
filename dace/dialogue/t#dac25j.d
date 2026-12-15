@@ -181,7 +181,7 @@ END
 APPEND T#DAC25J
 
 // "Gift"
-IF ~Global("T#DaceToBGiftTalk","GLOBAL",2)~ T#DTG_1
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceToBGiftTalk","GLOBAL",2)~ T#DTG_1
   SAY @25
   ++ @26 + T#DTG_2
   ++ @27 + T#DTG_3
@@ -237,7 +237,7 @@ END
 
 
 // Challenge 1
-IF ~Global("T#DaceToBCh1Talk","GLOBAL",2)~ T#DTC1_1
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceToBCh1Talk","GLOBAL",2)~ T#DTC1_1
   SAY @44
   =
   @45
@@ -316,7 +316,7 @@ END
 
 
 // Challenge 2
-IF ~Global("T#DaceToBCh2Talk","GLOBAL",2)~ T#DTC2_1
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceToBCh2Talk","GLOBAL",2)~ T#DTC2_1
   SAY @79
   ++ @80 DO ~IncrementGlobal("T#DaceToBCh2Talk","GLOBAL",1)~ + T#DTC2_2
   ++ @81 DO ~IncrementGlobal("T#DaceToBCh2Talk","GLOBAL",1)~ + T#DTC2_2
@@ -345,7 +345,7 @@ END
 
 
 // Challenge 3
-IF ~Global("T#DaceToBCh3Talk","GLOBAL",2)~ T#DTC3_1
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceToBCh3Talk","GLOBAL",2)~ T#DTC3_1
 SAY @92
 ++ @93 DO ~IncrementGlobal("T#DaceToBCh3Talk","GLOBAL",1)~ + T#DTC3_2
 ++ @94 DO ~IncrementGlobal("T#DaceToBCh3Talk","GLOBAL",1)~ + T#DTC3_3
@@ -411,7 +411,7 @@ END
 
 
 // Challenge 4
-IF ~Global("T#DaceToBCh4Talk","GLOBAL",2)~ T#DTC4_1
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceToBCh4Talk","GLOBAL",2)~ T#DTC4_1
   SAY @115
   ++ @116 DO ~IncrementGlobal("T#DaceToBCh4Talk","GLOBAL",1)~ + T#DTC4_2
   ++ @117 DO ~IncrementGlobal("T#DaceToBCh4Talk","GLOBAL",1)~ + T#DTC4_2
@@ -494,7 +494,7 @@ END
 
 
 // Challenge 5
-IF ~Global("T#DaceToBCh5Talk","GLOBAL",2)~ T#DTC5_1
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceToBCh5Talk","GLOBAL",2)~ T#DTC5_1
   SAY @158
   ++ @159 DO ~IncrementGlobal("T#DaceToBCh5Talk","GLOBAL",1)~ + T#DTC5_2
   ++ @160 DO ~IncrementGlobal("T#DaceToBCh5Talk","GLOBAL",1)~ + T#DTC5_2
@@ -525,7 +525,7 @@ END
 
 
 // Saradush
-IF ~Global("T#DaceToBSaradushTalk","GLOBAL",2)~ T#DTSD_1
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceToBSaradushTalk","GLOBAL",2)~ T#DTSD_1
   SAY @174
   ++ @175 DO ~IncrementGlobal("T#DaceToBSaradushTalk","GLOBAL",1)~ + T#DTSD_2
   ++ @176 DO ~IncrementGlobal("T#DaceToBSaradushTalk","GLOBAL",1)~ + T#DTSD_7
@@ -621,7 +621,7 @@ END
 
 
 // Reassurance
-IF ~Global("T#DaceToBReassureTalk","GLOBAL",2) Gender(Player1,MALE)~ T#DTGRM_1
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceToBReassureTalk","GLOBAL",2) Gender(Player1,MALE)~ T#DTGRM_1
   SAY @207
   ++ @208 DO ~IncrementGlobal("T#DaceToBReassureTalk","GLOBAL",1)~ + T#DTGRM_2
   ++ @209 DO ~IncrementGlobal("T#DaceToBReassureTalk","GLOBAL",1)~ + T#DTGRM_3
@@ -651,7 +651,7 @@ END
             
 
 // Reassurance
-IF ~Global("T#DaceToBReassureTalk","GLOBAL",2) Gender(Player1,FEMALE)~ T#DTGRF_1
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceToBReassureTalk","GLOBAL",2) Gender(Player1,FEMALE)~ T#DTGRF_1
   SAY @216
   ++ @208 DO ~IncrementGlobal("T#DaceToBReassureTalk","GLOBAL",1)~ + T#DTGRF_2
   ++ @217 DO ~IncrementGlobal("T#DaceToBReassureTalk","GLOBAL",1)~ + T#DTGRF_3
@@ -685,7 +685,7 @@ END
 // Dace ToB floating talks
 // ---------------------------------------------
 // "Check"
-IF ~Global("T#DaceToBCheckTalk","GLOBAL",2)~ T#DTK_1
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceToBCheckTalk","GLOBAL",2)~ T#DTK_1
   SAY @222
   ++ @223 DO ~IncrementGlobal("T#DaceToBCheckTalk","GLOBAL",1) SetGlobal("T#DaceToBApologyTalk","GLOBAL",1) RealSetGlobalTimer("T#DaceToBApologyTalkTimer","GLOBAL",1800)~ + T#DTK_2
   ++ @224 DO ~IncrementGlobal("T#DaceToBCheckTalk","GLOBAL",1) SetGlobal("T#DaceToBApologyTalk","GLOBAL",1) RealSetGlobalTimer("T#DaceToBApologyTalkTimer","GLOBAL",1800)~ + T#DTK_3
@@ -932,29 +932,32 @@ IF ~Global("T#DaceJWLich","GLOBAL",1)~ T#DaceJWLich
 END
 
 
-//sendai enclave spider  passage CHANGE CODE AREA TRIGGER
-IF ~Global("T#DaceJToBSpiders","GLOBAL",1)~ T#DAC25JToBLich
+// Sendai spider passage
+IF ~Global("T#DaceJToBSpiders","GLOBAL",1) AreaCheck("AR6103")~ T#DAC25JToBSpiders
   SAY @292 /* ~We definitely should have picked the other door.~[t#dac972] */
   IF ~~ DO ~IncrementGlobal("T#DaceJToBSpiders","GLOBAL",1) RealSetGlobalTimer("T#DaceJToBSpidersTimer","GLOBAL",30) Panic()~ EXIT //(Dace panicks completely.  That's a helluva lot of spiders)
 END
 
 
 //sendai lich
-IF ~Global("T#DaceJToBLich","GLOBAL",1)~ T#DAC25JToBLich
+IF ~Global("T#DaceJToBLich","GLOBAL",1) AreaCheck("AR6110") CombatCounter(0) !See([ENEMY])~ T#DAC25JToBLich
   SAY @293 /* ~This is lich--what?  Seventy-eight?  A hundred and two?  I lost count.  Or is that dragons I'm thinking of?  What, I'm sorry, am I bein' flippant again?  You have to admit, we do seem to meet more than our fair share of liches, dolls.   An' dragons, for that matter.~[t#dac972] */
   IF ~~ DO ~IncrementGlobal("T#DaceJToBLich","GLOBAL",1)~ EXIT
 END
 
 
-//sendai and statues
-IF ~Global("T#DaceJToBSendaiStatues","GLOBAL",1)~ T#DAC25JToBLich
-  SAY @294 /* ~Isn't she even slightly alarmed by the fact that we got this far?  Do all Bhaalspawn tend towards mild craziness?  I'm startin' to reconsider this committment stuff, Duckster.~[t#dac972] */
-  IF ~~ DO ~IncrementGlobal("T#DaceJToBSendaiStatues","GLOBAL",1)~ EXIT
 END
 
+// Interject before Sendai starts the statue cutscene in state 14.
+INTERJECT_COPY_TRANS SENDAI 13 T#DaceJToBSendaiStatues
+== T#DAC25J IF ~InParty("T#Dace") InMyArea("T#Dace") !StateCheck("T#Dace",CD_STATE_NOTVALID)~ THEN
+@294 /* ~Isn't she even slightly alarmed by the fact that we got this far?  Do all Bhaalspawn tend towards mild craziness?  I'm startin' to reconsider this committment stuff, Duckster.~[t#dac972] */
+END
 
-//eye room in Ab's lair CHANGE CODE--AREA TRIGGERED
-IF ~Global("T#DaceJToBEyes","GLOBAL",1)~ T#DAC25JToBLich
+APPEND T#DAC25J
+
+// Eye room in Abazigal's lair
+IF ~Global("T#DaceJToBEyes","GLOBAL",1) AreaCheck("AR6003") CombatCounter(0) !See([ENEMY])~ T#DAC25JToBEyes
   SAY @295 /* ~This is, ahh, odd.  Hey, Ducky, did you see that?  Didja see it?  See?  Get it?  Yeah, don't gimme that look.  I'm havin' a bad day.  A lot of bad days, actually.  Let me have the occasional truly terrible floatin' eyeball joke, please.~[t#dac972] */
   IF ~~ DO ~IncrementGlobal("T#DaceJToBEyes","GLOBAL",1)~ EXIT
 END
@@ -1009,7 +1012,7 @@ END
 
 // After-talk
 APPEND T#DAC25J
-IF ~Global("T#DaceWraith","GLOBAL",2)~ T#DaceWraithtalk
+IF ~Global("T#DaceRomanceActive","GLOBAL",2) Global("T#DaceWraith","GLOBAL",2)~ T#DaceWraithtalk
   SAY @308
   ++ @309 DO ~IncrementGlobal("T#DaceWraith","GLOBAL",1)~ + T#DaceWraithtalk2
   ++ @310 DO ~IncrementGlobal("T#DaceWraith","GLOBAL",1)~ + T#DaceWraithtalk2
@@ -1039,8 +1042,8 @@ IF ~Global("T#DaceToBTimeForFlirt","GLOBAL",1) Global("T#DaceRomanceActive","GLO
   IF ~RandomNum(10,6)~ DO ~SetGlobal("T#DaceToBTimeForFlirt","GLOBAL",0) RealSetGlobalTimer("T#DaceToBFlirtTimer","GLOBAL",1800)~ + T#DaceInit_ToBFlirts6
   IF ~RandomNum(10,7)~ DO ~SetGlobal("T#DaceToBTimeForFlirt","GLOBAL",0) RealSetGlobalTimer("T#DaceToBFlirtTimer","GLOBAL",1800)~ + T#DaceInit_ToBFlirts7
   IF ~RandomNum(10,8)~ DO ~SetGlobal("T#DaceToBTimeForFlirt","GLOBAL",0) RealSetGlobalTimer("T#DaceToBFlirtTimer","GLOBAL",1800)~ + T#DaceInit_ToBFlirts8
-  IF ~RandomNum(10,9)~ DO ~SetGlobal("T#DaceToBTimeForFlirt","GLOBAL",0) RealSetGlobalTimer("T#DaceToBFlirtTimer","GLOBAL",1800)~ + T#DaceInit_ToBFlirts7
-  IF ~RandomNum(10,10)~ DO ~SetGlobal("T#DaceToBTimeForFlirt","GLOBAL",0) RealSetGlobalTimer("T#DaceToBFlirtTimer","GLOBAL",1800)~ + T#DaceInit_ToBFlirts8
+  IF ~RandomNum(10,9)~ DO ~SetGlobal("T#DaceToBTimeForFlirt","GLOBAL",0) RealSetGlobalTimer("T#DaceToBFlirtTimer","GLOBAL",1800)~ + T#DaceInit_ToBFlirts9
+  IF ~RandomNum(10,10)~ DO ~SetGlobal("T#DaceToBTimeForFlirt","GLOBAL",0) RealSetGlobalTimer("T#DaceToBFlirtTimer","GLOBAL",1800)~ + T#DaceInit_ToBFlirts10
 END
 
 IF ~~ T#DaceInit_ToBFlirts1
@@ -1380,9 +1383,9 @@ END
 IF ~~ T#DaceFlirtsToB_hair2
   SAY @395
   = @396
-  ++ @397 + T#DaceFlirtsToB_hair1
-  ++ @398 + T#DaceFlirtsToB_hair2
-  ++ @399 + T#DaceFlirtsToB_hair3
+  ++ @397 + T#DaceFlirtsToB_hair21
+  ++ @398 + T#DaceFlirtsToB_hair22
+  ++ @399 + T#DaceFlirtsToB_hair23
 END
 
 IF ~~ T#DaceFlirtsToB_hair21
@@ -1565,7 +1568,7 @@ END
 
 IF ~~ T#DaceFlirtsToB_end
   SAY @447 /* ~Oh... oh, gods.  I'd ask if you're kiddin', <CHARNAME>, but I can see by the look in your eyes that you're not.  How... how could you?  Just outta curiosity... ?  When you knew how hard it was for me to come to terms with... with actually lovin' you.  After everything I gambled to be with you... and everything you've done for me, how you've made me trust you... care so much... when I always told myself what nonsense that was, how it'd bite me on the rear someday... how?  Never mind.  Don't speak to me anymore, please.  I... told you I'd see this through, and I will, but—just—oh, my poor heart.~[t#dac768] */
-  IF ~~ DO ~SetGlobal("T#DaceRomanceActive","GLOBAL",3)~ EXIT
+  IF ~~ DO ~SetGlobal("T#DaceRomanceActive","GLOBAL",3) SetGlobal("T#DaceEpi_dump","GLOBAL",1)~ EXIT
 END
 
 END

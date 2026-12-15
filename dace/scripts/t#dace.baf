@@ -1,6 +1,18 @@
 // ---------------------------------------------
 // Dace SoA Script
 // ---------------------------------------------
+// Earlier SoA player-initiated breakups wrote the wrong global.
+IF
+    InParty(Myself)
+    Global("T#DaceRomance","GLOBAL",3)
+    Global("T#DaceRomanceActive","GLOBAL",2)
+THEN
+  RESPONSE #100
+    SetGlobal("T#DaceRomanceActive","GLOBAL",3)
+    SetGlobal("T#DaceEpi_dump","GLOBAL",1)
+    SetGlobal("T#DaceTimeForFlirt","GLOBAL",0)
+END
+
 // Initial meeting
 IF
     See(Player1)
@@ -190,7 +202,7 @@ IF
     InParty(Myself)
     !Dead("T#Dace")
     !Global("T#DaceFromBeginning","GLOBAL",1)
-    Global("T#DaceIntTalks","GLOBAL",22)
+    Global("T#DaceIntTalks","GLOBAL",10)
     Global("T#DaceFriendshipActive","GLOBAL",0)
 THEN
   RESPONSE #100
@@ -201,7 +213,7 @@ END
 IF // If there's a romance already happening with the PC
     InParty(Myself)
     !Dead("T#Dace")
-    Global("T#DaceIntTalks","GLOBAL",22)
+    Global("T#DaceIntTalks","GLOBAL",10)
     Global("T#DaceFriendshipActive","GLOBAL",0)
     OR(4)
       Global("AerieRomanceActive","GLOBAL",2)
@@ -364,6 +376,7 @@ END
 // Dace Initiated PC Flirts
 // ---------------------------------------------
 IF
+    !Global("T#DaceRomanceActive","GLOBAL",3)
     Global("T#DaceFlirtsCheck","GLOBAL",0)
     InParty(Myself)
     !Dead("T#Dace")
@@ -381,6 +394,7 @@ IF
     RealGlobalTimerExpired("T#DaceFlirtTimer","GLOBAL")
     InParty(Myself)
     !Dead("T#Dace")
+    !Global("T#DaceRomanceActive","GLOBAL",3)
     Global("T#DaceTimeForFlirt","GLOBAL",0)
     !Global("T#DaceFriendshipActive","GLOBAL",1)
     OR(2)
@@ -400,6 +414,7 @@ THEN
 END
 
 IF
+    !Global("T#DaceRomanceActive","GLOBAL",3)
     Global("T#DaceTimeForFlirt","GLOBAL",1)
     InParty(Myself)
     !Dead("T#Dace")
@@ -666,6 +681,74 @@ IF
     !StateCheck(Myself,CD_STATE_NOTVALID)
     !StateCheck(Player1,CD_STATE_NOTVALID)
     Global("T#DaceJPlPrison","GLOBAL",1)
+THEN
+  RESPONSE #100
+    MoveToObject(Player1)
+    Dialogue(Player1)
+END
+
+
+// Umar Hills cabin
+IF
+    InParty(Myself)
+    See(Player1)
+    !Dead("T#Dace")
+    !StateCheck(Myself,CD_STATE_NOTVALID)
+    !StateCheck(Player1,CD_STATE_NOTVALID)
+    AreaCheck("AR1102")
+    CombatCounter(0)
+    !See([ENEMY])
+    Global("T#DaceJUmar","GLOBAL",0)
+THEN
+  RESPONSE #100
+    IncrementGlobal("T#DaceJUmar","GLOBAL",1)
+END
+
+IF
+    InParty(Myself)
+    See(Player1)
+    !Dead("T#Dace")
+    !StateCheck(Myself,CD_STATE_NOTVALID)
+    !StateCheck(Player1,CD_STATE_NOTVALID)
+    AreaCheck("AR1102")
+    CombatCounter(0)
+    !See([ENEMY])
+    Global("T#DaceJUmar","GLOBAL",1)
+THEN
+  RESPONSE #100
+    MoveToObject(Player1)
+    Dialogue(Player1)
+END
+
+
+// Shadow dragon
+IF
+    InParty(Myself)
+    See(Player1)
+    !Dead("T#Dace")
+    !StateCheck(Myself,CD_STATE_NOTVALID)
+    !StateCheck(Player1,CD_STATE_NOTVALID)
+    AreaCheck("AR1402")
+    CombatCounter(0)
+    !See([ENEMY])
+    See("ShaDra01")
+    Global("T#DaceJAma","GLOBAL",0)
+THEN
+  RESPONSE #100
+    IncrementGlobal("T#DaceJAma","GLOBAL",1)
+END
+
+IF
+    InParty(Myself)
+    See(Player1)
+    !Dead("T#Dace")
+    !StateCheck(Myself,CD_STATE_NOTVALID)
+    !StateCheck(Player1,CD_STATE_NOTVALID)
+    AreaCheck("AR1402")
+    CombatCounter(0)
+    !See([ENEMY])
+    See("ShaDra01")
+    Global("T#DaceJAma","GLOBAL",1)
 THEN
   RESPONSE #100
     MoveToObject(Player1)

@@ -12,6 +12,7 @@ IF
     RealGlobalTimerExpired("T#DaceIntTalksTimer","GLOBAL")
     !Global("T#DaceJackass","GLOBAL",1)
     Global("T#DaceFromBeginning","GLOBAL",1)
+    Global("T#DaceFriendshipActive","GLOBAL",0)
     Global("T#DaceIntTalks","GLOBAL",10)
     !Global("AerieRomanceActive","GLOBAL",2)
     !Global("AnomenRomanceActive","GLOBAL",2)
