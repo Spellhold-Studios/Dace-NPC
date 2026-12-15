@@ -3,7 +3,7 @@
 @2    = ~Dacian Jean Linton joined <CHARNAME> as a bounty hunter in the party's employ, but soon came to be a companion as well as a skillful ally.  She speaks loudly and to anyone who will listen about many things, not the least of these being her intention to retire to the horse farm she owns, where she plans to follow in her father's footsteps and breed what will undoubtably be ranked one day among the finest mounts in all of Faerun.~
 @3    = ~Simple, to the point, no mention of my advanced age or general insufferability.  I like this fella.~
 @4    = ~I get this ugly feelin' that we've been entirely sucked into these goings-on, with no hope of escape.  Good one, Ducky.~
-@5    = ~The only thing that irritates me about these buerocratic ninnies is that they actually think they could stop us.  We have places to be, dammit!  We're busy dispensin' with destiny once an' for all, thank you very much!  I'm sick of Ducky gettin' hunted like this!  I'm sick of destiny!  Look where destiny gets you!  Here!  Never thought I'd be standing in the middle of a desert an' rantin' like a madwoman to a pack of angry Tethyrans, that's for damn sure!~
+@5    = ~The only thing that irritates me about these bureaucratic ninnies is that they actually think they could stop us.  We have places to be, dammit!  We're busy dispensin' with destiny once an' for all, thank you very much!  I'm sick of Ducky gettin' hunted like this!  I'm sick of destiny!  Look where destiny gets you!  Here!  Never thought I'd be standing in the middle of a desert an' rantin' like a madwoman to a pack of angry Tethyrans, that's for damn sure!~
 @6    = ~And I never thought I would be trading words with a crazed follower of <CHARNAME>, but here we are.  Men!  Kill them all!~
 @7    = ~Ducky, I have quite literally lost count of the number of dragons you've dragged us in front of at this point.  Would've thought we'd have wiped out the entire lot of 'em by now.~
 @8    = ~Wow. Elminster. How 'bout them apples, Ducky?~
@@ -188,7 +188,7 @@
 @187  = ~Stop soundin' so bitter, Ducky.  Doesn't become you.  Destiny, fate--it might exist, but I still don't believe it can force anything on you.  Just keep bein' my dearest Duck an' this will turn out all right.~ [t#dac621]
 @188  = ~Sure thing, Ducky.  Chief Morale Officer Linton, that's me.  Always some excess cheer to spread.~ [t#dac622]
 @189  = ~That's a disgusting thing to say, <CHARNAME>.  Makes my skin crawl to hear that come outta your mouth.  You can't possibly mean that, can you?~ [t#dac623]
-@190  = ~Of course.  In fact, I perhaps wasn't strong enough in expressing my feelings the first time around.  I find this kind of ambition very admirable.  I would do this myself--more sucessfully, of course--if I felt a city was getting in my way.~
+@190  = ~Of course.  In fact, I perhaps wasn't strong enough in expressing my feelings the first time around.  I find this kind of ambition very admirable.  I would do this myself--more successfully, of course--if I felt a city was getting in my way.~
 @191  = ~I don't know, Dace.  You have to admit, that kind of single-minded drive towards a goal--well, I think it's a little impressive.~
 @192  = ~Maybe not.  I don't know.  All of this is very confusing and upsetting, Dace.  Cut me some slack.~
 @193  = ~Settle, Linton.  I was just joking.~
@@ -203,8 +203,8 @@
 @202  = ~Nonsense.  The end result is a noble goal, not power-mad ambitious destruction.  They're completely different things.~
 @203  = ~No!  I don' t know!  Maybe somethin' needs to be done, but that doesn't mean you need to start thinkin' that it's your right or duty or somethin' to be the one who does it.  That's just another kind of ambition!  I don' t know.  Just leave me be for now, Ducky.~ [t#dac629]
 @204  = ~Fair enough, I suppose.  Just don't start thinkin' that your fondest ambition is to destroy their fondest ambitions.  That'd make you just as guilty, if you ask me.~ [t#dac630]
-@205  = ~Don't sound so damned sure of yourself, Ducky.  That smacks of sanctimony an' makes me powerfully uncomfortable.  You can't go around arbitrarily assingin' value to your "good" ambitions to destroy "bad" ambitions.  It's a load of horse-plop an' you'd better take a good, hard look at your attitude.~ [t#dac631]
-@206  = ~Ducky, darlin', I get an awful feelin' in the pit of my stomach that you might be right.  I despise the idea of the forces of destiny guidin' and watchin' me, and here I am, at *your* side.  I'm gettin' this sinkin' sensation that by your side might be the worst place in the mulitverse to be for a fate-hater durin' all of this.~ [t#dac632]
+@205  = ~Don't sound so damned sure of yourself, Ducky.  That smacks of sanctimony an' makes me powerfully uncomfortable.  You can't go around arbitrarily assignin' value to your "good" ambitions to destroy "bad" ambitions.  It's a load of horse-plop an' you'd better take a good, hard look at your attitude.~ [t#dac631]
+@206  = ~Ducky, darlin', I get an awful feelin' in the pit of my stomach that you might be right.  I despise the idea of the forces of destiny guidin' and watchin' me, and here I am, at *your* side.  I'm gettin' this sinkin' sensation that by your side might be the worst place in the multiverse to be for a fate-hater durin' all of this.~ [t#dac632]
 @207  = ~Now that I've broken down an' admitted I love you, Ducky, reassure me of somethin'.  You're not gonna go all male on me an' decide you're the head of this relationship, or anythin', right?  No possessive nonsense, no silly posturin'?~ [t#dac512]
 @208  = ~Dace, you nut.  When have I ever done any of that before?  I'm certainly not going to start now.~
 @209  = ~I'll try to restrain my manly urges, Linton.  Possessiveness would most likely send you running.~
@@ -236,9 +236,9 @@
 @235  = ~Ducky, can I ask you somethin'?  D'ya think I'm really so much to blame for that thing that happened between Luke an' me?  I mean, do I owe Ever an apology, or anythin'?~ [t#dac526]
 @236  = ~You know how I feel about apologies, of course--a waste of time that just draws attention to the problem--but other people seem to put so much stock in 'em and I can't help wonderin' if it wouldn't make things a little easier when all this is over.  I'd like to be close to Ever again, have her an' maybe even her brats to my land, that sort of thing.~ [t#dac527]
 @237  = ~Dace, are you honestly, sincerely asking me if I think you're to blame for sleeping with your sister's husband?  And if I think you owe her an apology?  You can be great, Linton, but sometimes you're just too much.  Yes and yes.~
-@238  = ~Of course you're to blame, you idiot!  You were an intelligent adult making a deliberate choice!  And of course you owe her--you mean to tell me you've never even apologized to Everdine about this?~
-@239  = ~Well, Dace, I guess I just feel the way you do.  It wasn't that big a deal, apologies *are* a waste of time, and Everdine ought to just get over it.~
-@240  = ~It might help things along, yes.  You were at least as much to blame as Luke was, to be fair, and I'm sure--very, very sure--that he has apologized to her about this.  Most likely he has apologized many, many times and continues to do so almost daily, thanks to his single indiscretion with the incomprable Dace.  You're Trouble, Linton, have I ever told you that?  Trouble.~
+@238  = ~Of course you're to blame, you idiot!  You were an intelligent adult making a deliberate choice!  And of course you owe her--you mean to tell me you've never even apologized to Everdeen about this?~
+@239  = ~Well, Dace, I guess I just feel the way you do.  It wasn't that big a deal, apologies *are* a waste of time, and Everdeen ought to just get over it.~
+@240  = ~It might help things along, yes.  You were at least as much to blame as Luke was, to be fair, and I'm sure--very, very sure--that he has apologized to her about this.  Most likely he has apologized many, many times and continues to do so almost daily, thanks to his single indiscretion with the incomparable Dace.  You're Trouble, Linton, have I ever told you that?  Trouble.~
 @241  = ~Awww, Ducky, don't be so hard on me.  I get sorta vague an' whatnot when I have to deal with this morally-related interpersonal nonsense. Anyway, you're probably right.  Waste of time or not, I probably oughta at least toss a half-assed apology Ever's way.  I *was* there, after all, and it *was* her husband.  Hell, maybe Aurelia will even speak to me again, if I do that.~ [t#dac528]
 @242  = ~Thanks for the advice, darlin'.  I feel better, like this is somethin' to sorta look forward to.~ [t#dac529]
 @243  = ~I like your attitude, Ducky.  An' to tell you the truth, I agree completely.  Bunch of overreactin' and silliness about somethin' so small.  Still, I might toss a half-assed apology Ever's way, just to smooth things over.  Wouldn't hurt my pride too much, and maybe even ol' Aurelia will cut me some slack if I do.~ [t#dac530]
@@ -276,7 +276,7 @@
 @275  = ~Yeah!  An' the rest of these Damn Fools are even invited, if they'd like to come.  See, Ducky?  Isn't that better than goin' and becomin' a god, or somethin'?  No, don't answer that--be nice to Dace an' just smile an' nod.~
 @276  = ~Here's a question both loaded an' pointless--d'ya think your life is easier because you're a man?  I don't just mean with the whole Bhaalspawn thing--I mean just everyday stuff, and how people treat you an' whatnot.~ [t#dac933]
 @277  = ~Naturally.  For good or for ill, women are somewhat oppressed by most societies.~
-@278  = ~Easier?  I dont know about that.  I think it's circumstances and attitude that contribute to the relative "difficulty" of one's life, not gender.~
+@278  = ~Easier?  I don't know about that.  I think it's circumstances and attitude that contribute to the relative "difficulty" of one's life, not gender.~
 @279  = ~Not at all.  Women have an easier way through life, if you ask me.  It's just how the system is set up.~
 @280  = ~Sadly, yes.  Men do have an easier time of it than women.  We have more authority and more opportunities.~
 @281  = ~For good or for ill?  That's a funny way of puttin' it.  Still, even oppression can be circumvented by determination and smarts to some extent.~
@@ -292,7 +292,7 @@
 @291  = ~Oh.  A lich.  How delightful.  It's been about two days since we fought a lich, after all.~ [t#dac972]
 @292  = ~We definitely should have picked the other door.~ [t#dac972]
 @293  = ~This is lich--what?  Seventy-eight?  A hundred and two?  I lost count.  Or is that dragons I'm thinking of?  What, I'm sorry, am I bein' flippant again?  You have to admit, we do seem to meet more than our fair share of liches, dolls.  An' dragons, for that matter.~ [t#dac972]
-@294  = ~Isn't she even slightly alarmed by the fact that we got this far?  Do all Bhaalspawn tend towards mild craziness?  I'm startin' to reconsider this committment stuff, Duckster.~ [t#dac972]
+@294  = ~Isn't she even slightly alarmed by the fact that we got this far?  Do all Bhaalspawn tend towards mild craziness?  I'm startin' to reconsider this commitment stuff, Duckster.~ [t#dac972]
 @295  = ~This is, ahh, odd.  Hey, Ducky, did you see that?  Didja see it?  See?  Get it?  Yeah, don't gimme that look.  I'm havin' a bad day.  A lot of bad days, actually.  Let me have the occasional truly terrible floatin' eyeball joke, please.~ [t#dac972]
 @296  = ~What of the inevitable pain you must give to the one you love? This woman, the one whom you call "Dace".~
 @297  = ~What in the nine hells are you talkin' about?  <CHARNAME>'s given me nothin' but joy.  Well, generally.~
@@ -378,7 +378,7 @@
 @377  = ~(You come behind Dace and wrap your arms around her waist to hug her, but she squirms away and shoots you an arch look over her shoulder.)~
 @378  = ~Keep your mind on the matter at hand, Fearless Leader.~
 @379  = ~Why, thank you, darlin'... hey, are you all right?  Or just trying to cop a feel? Anythin' to make your day a little brighter, though, doll.~ [t#dac746]
-@380  = ~Thank you, <CHARNAME>. You let me know if you get to feelin' down, though, all right?  I'll harrangue you viciously until you forget your worries in the face of my monolithic obnoxiousness... ~
+@380  = ~Thank you, <CHARNAME>. You let me know if you get to feelin' down, though, all right?  I'll harangue you viciously until you forget your worries in the face of my monolithic obnoxiousness... ~
 @381  = ~Hugs again? Hey... the Dace will always hug you if you really need a hug, honey.  She might tease you mercilessly afterwards, but she'll hug you.  Everythin's gonna be all right, darlin'... really.  One way or another... and you know I don't go in much for optimistic platitudes, so if I'm sayin' it, I must believe it.  Buck up and keep movin' and we'll be sittin' down and laughin' about all of this in no time.~
 @382  = ~(You cup Dace's cheek in your hand and she nuzzles it distractedly before nipping you lightly on the palm and flashing you a quick grin.)~
 @383  = ~Hrm.  Must've been a good Dace today if I'm gettin' petted... ~ [t#dac747]
@@ -418,12 +418,12 @@
 @417  = ~Do you, now?  I'm not going to forget you said that, you know.  Might even hold you to it, if the mood strikes me.~ [t#dac754]
 @418  = ~Bah, mush and stuff-and-nonsense.  Suppose you want me to say I love you, too.  Well, I do.  Now stow it and keep movin' so I can sit down sometime today.~ [t#dac755]
 @419  = ~Might be rather fond of you, m'self, darlin'.~ [t#dac756]
-@420  = ~Nice try, Ducky... but I don't see a gaping head wound on me, do you?  Yeah, I'm probably in full posession of my facilities right now, so bathing with you isn't happening.~ [t#dac757]
+@420  = ~Nice try, Ducky... but I don't see a gaping head wound on me, do you?  Yeah, I'm probably in full possession of my faculties right now, so bathing with you isn't happening.~ [t#dac757]
 @421  = ~Oh, for cryin' out loud... !  Fine, Ducky.  Fine.  I'll get into a tiny, tepid tub with you and we'll soak in our collective filth.  Will that make you happy?~ [t#dac758]
 @422  = ~(Triumphantly, you lead Dace to where you've arranged a private bath.  The tub is full of hot, clear water, and it isn't really too terribly small for the two of you.  Despite her protestations, Dace strips down and climbs in before you.  You settle yourself in between her legs and lean back against her chest, and she wraps her arms contentedly around you, kissing you lightly on the top of your head.)~
 @423  = ~Mrrf.  I guess this isn't too bad, Ducky.  Not that I'm likin' it any, but at least I'm not miserable.  Now, pardon me while I take a nap... I'll wash your hair when I wake up, all right?  Don't move around too much, you'll wake me... ~
 @424  = ~(Dace gives you a long, hard stare when you ask her to bathe with you.  Slowly, she raises one eyebrow, continuing to stare at you.  Even more slowly, still staring at you, she drops the eyebrow, then turns away very deliberately, apparently deciding not to dignify your invitation with a response.)~
-@425  = ~(Dace pauses to consider your inviation for a moment, then looks at you almost gravely and nods.)~
+@425  = ~(Dace pauses to consider your invitation for a moment, then looks at you almost gravely and nods.)~
 @426  = ~All right, darlin'.~ [t#dac760]
 @427  = ~(You arrange with the attendant for a private bath in a washtub that is blessedly larger than usual.  Glad that Dace has done the rare thing in taking you up on the invitation, you turn to her, kissing her deeply.  She puts her hands on either side of your face and meets your kiss hungrily as you reach down to undo her tunic.  She breaks away from you and removes her clothing, her eyes locked on you as you do the same, her hands shaking slightly.)~
 @428  = ~(After staring at one another for a long moment, you slide into the hot water, and Dace enters after you, nestling herself between your legs and leaning back against you, breathing a long, low sigh of pleasure.  You wrap your arms around her and move your mouth to her neck, planting long, slow kisses in a line up to her temple.  She shudders almost violently and turns over suddenly so that she is facing you, her body stretched out against yours.  She kisses you on the mouth almost fiercely, a low moan rising in her throat.)~
