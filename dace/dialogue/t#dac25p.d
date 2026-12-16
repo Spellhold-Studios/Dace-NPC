@@ -21,8 +21,8 @@ IF ~~ T#DJ4_3
 END
 
 
-//Tob Leave Friend
-IF ~Global("T#DaceJoined","GLOBAL",1) Global("T#DaceFriendshipActive","GLOBAL",1)~ T#DP4_1
+// Non-romantic dismissal and Pocket Plane return
+IF ~Global("T#DaceJoined","GLOBAL",1) !Global("T#DaceRomanceActive","GLOBAL",2)~ T#DP4_1
   SAY @5
   ++ @6 + T#DP4_2
   ++ @7 + T#DP4_3

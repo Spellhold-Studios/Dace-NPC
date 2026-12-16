@@ -1141,7 +1141,7 @@ END
 
 
 //SOA INT 1
-IF ~Global("T#DaceIntTalks","GLOBAL",1)~ T#DI1_1
+IF ~Global("T#DaceIntTalks","GLOBAL",1) RealGlobalTimerExpired("T#DaceIntTalksTimer","GLOBAL")~ T#DI1_1
   SAY @360
   ++ @361 DO ~RealSetGlobalTimer("T#DaceIntTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceIntTalks","GLOBAL",1)~ + T#DI1_2
   ++ @362 DO ~RealSetGlobalTimer("T#DaceIntTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceIntTalks","GLOBAL",1)~ + T#DI1_2

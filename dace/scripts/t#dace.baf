@@ -126,6 +126,9 @@ IF
     !StateCheck(Myself,CD_STATE_NOTVALID)
     !StateCheck(Player1,CD_STATE_NOTVALID)
     !Global("T#DaceJackass","GLOBAL",1)
+    OR(2)
+      !Global("T#DaceIntTalks","GLOBAL",1)
+      RealGlobalTimerExpired("T#DaceIntTalksTimer","GLOBAL")
     OR(5)
       Global("T#DaceIntTalks","GLOBAL",1)
       Global("T#DaceIntTalks","GLOBAL",3)
@@ -1131,6 +1134,17 @@ END
 // ---------------------------------------------
 // Scripted banters
 // ---------------------------------------------
+
+// Anomen passed after hearing the offer. Skip the failed-test follow-up.
+IF
+    InParty(Myself)
+    Global("T#DaceAnomen","GLOBAL",1)
+    GlobalGT("T#DaceAnoSleep","GLOBAL",0)
+    Global("AnomenIsKnight","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("T#DaceAnomen","GLOBAL",2)
+END
 
 // Edwin (morning after)
 IF
