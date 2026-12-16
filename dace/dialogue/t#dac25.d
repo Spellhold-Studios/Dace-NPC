@@ -183,13 +183,13 @@ END
 //If NOT with at beginning of TOB and either friend or romance--after Illasera defeated, Dace spawns, walks over
 APPEND T#DAC25
 
-IF WEIGHT #-1 ~Global("T#DaceToBJoin","GLOBAL",1)~ T#DaceToBJoin
+IF WEIGHT #-1 ~Global("T#DaceExistsToBJoin","GLOBAL",1)~ T#DaceToBJoin
   SAY @52
-  ++ @18 DO ~IncrementGlobal("T#DaceToBJoin","GLOBAL",1)~ + T#DaceToBJoin.1
-  ++ @19 DO ~IncrementGlobal("T#DaceToBJoin","GLOBAL",1)~ + T#DaceToBJoin.1
-  ++ @20 DO ~IncrementGlobal("T#DaceToBJoin","GLOBAL",1)~ + T#DaceToBJoin.1
-  ++ @21 DO ~IncrementGlobal("T#DaceToBJoin","GLOBAL",1)~ + T#DaceToBJoin.1
-  ++ @22 DO ~IncrementGlobal("T#DaceToBJoin","GLOBAL",1)~ + T#DaceToBJoin.1
+  ++ @18 DO ~IncrementGlobal("T#DaceExistsToBJoin","GLOBAL",1)~ + T#DaceToBJoin.1
+  ++ @19 DO ~IncrementGlobal("T#DaceExistsToBJoin","GLOBAL",1)~ + T#DaceToBJoin.1
+  ++ @20 DO ~IncrementGlobal("T#DaceExistsToBJoin","GLOBAL",1)~ + T#DaceToBJoin.1
+  ++ @21 DO ~IncrementGlobal("T#DaceExistsToBJoin","GLOBAL",1)~ + T#DaceToBJoin.1
+  ++ @22 DO ~IncrementGlobal("T#DaceExistsToBJoin","GLOBAL",1)~ + T#DaceToBJoin.1
 END
 
  IF ~~ T#DaceToBJoin.1

@@ -4,7 +4,7 @@
 BEGIN T#DACEP
 
 // Suss Track Leave
-IF ~Global("T#DaceJoined","GLOBAL",1) GlobalLT("T#DaceSussTalks","GLOBAL",30)~ T#DP1_1
+IF ~Global("T#DaceJoined","GLOBAL",1) GlobalLT("T#DaceSussTalks","GLOBAL",26) !Global("T#DaceRomanceActive","GLOBAL",2)~ T#DP1_1
   SAY @2000
   ++ @2001 + T#DP1_2
   ++ @2002 + T#DP1_2

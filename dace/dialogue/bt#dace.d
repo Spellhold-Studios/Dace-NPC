@@ -193,6 +193,7 @@ OR(2)
   Global("AnomenIsKnight","GLOBAL",1)
   Global("AnomenIsKnight","GLOBAL",0)
 Global("AnomenIsNotKnight","GLOBAL",0)
+Global("T#DaceAnoSleep","GLOBAL",0)
 Global("T#DaceAnomen","GLOBAL",1)
 ~
 THEN BT#DACE T#DACEANOS2A
@@ -270,7 +271,9 @@ Range("Anomen",30)
 !StateCheck("T#Dace",CD_STATE_NOTVALID)
 Global("AnomenIsNotKnight","GLOBAL",1)
 Global("T#DaceAnomen","GLOBAL",1)
-Global("T#DaceAnoSleep","GLOBAL",1)
+GlobalGT("T#DaceAnoSleep","GLOBAL",0)
+!Global("AnomenRomanceActive","GLOBAL",1)
+!Global("AnomenRomanceActive","GLOBAL",2)
 ~
 THEN BT#DACE T#DACEANOS2B
 @63 /* ~Hey, Bunny, the offer still stands, you know...~[t#dac972] */ 

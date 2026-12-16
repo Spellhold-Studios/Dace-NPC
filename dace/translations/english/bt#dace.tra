@@ -43,7 +43,7 @@
 @42   = ~I know what you name is, darlin'.  Why is everybody always repeatin' their names for me?  Like I don't remember or somethin'.  But yeah, to me, for now, your name is Mister Bunny Delryn.~
 @43   = ~Bunny--Miss Linton, I find this to be a great insult to my honour.  I am no pet of yours to be called by such an intimate nomen!~
 @44   = ~Darlin', I don't do this to make fun.  I don't do this because I don't like you.  I don't do this  to exert control over you, either.  It's just because I have a bad habit of namin' people things in my head for no reason at all, and then a worse habit of usin' those names on their unsuspecting owners.~
-@45   = ~I find this...quirk...of your to be almost as unsavory and objectionable as the rest of your personality, Miss Linton.  My honor and respect for <CHARNAME> have thus far unfortunately prevented me from objecting any more strenously.  Should you persist, however, I may be forced to take action.~
+@45   = ~I find this...quirk...of your to be almost as unsavory and objectionable as the rest of your personality, Miss Linton.  My honor and respect for <CHARNAME> have thus far unfortunately prevented me from objecting any more strenuously.  Should you persist, however, I may be forced to take action.~
 @46   = ~Good for you, Bunny!  Now, my question--~
 @47   = ~Miss Linton, this conversation is over.~
 @48   = ~Hey, Bunny, want to sleep with me tonight?~ [t#dac972]
@@ -205,7 +205,7 @@
 @204  = ~I wouldn't that.  It's just kinda weird, is all.  You both seem to be pretty crazy about each other, in a similarly weird way, but there's a sort of oddball informality to it.  That was probably your idea, wasn't it?~
 @205  = ~Mostly, yeah.  I promise I'm not bein' mean or anythin', though.  I am pretty darn crazy about Ducky, truth be told, an' informal or not, I don't see it crashin' to a halt anytime soon.~
 @206  = ~Good.  I like you just fine, Dace, to use your turn-of-phrase, and I think <CHARNAME> could do a whole lot worse, anyway.~
-@207  = ~Oh, ha-ha, darlin'.  Regular font of enthusiasam, aren't you?~
+@207  = ~Oh, ha-ha, darlin'.  Regular font of enthusiasm, aren't you?~
 @208  = ~Just don't break "Ducky's" heart, Dace, all right?~
 @209  = ~I'll try not to stomp on it too much, sugar.  You tell Ducky to promise the same, though.~
 @210  = ~For you, Dace, of course I will.~
@@ -286,14 +286,14 @@
 @285  = ~Yeah, well, how can you preach about the importance of family when you're not with yours?~
 @286  = ~I have a duty to my family, Miss Linton, and I have a duty to my god.  I will not be called upon to answer as to the balance between these two duties by one such as you.~
 @287  = ~Fair enough.  Then I'm not gonna feel the slightest bit bad about not bein' made to feel guilty about sleepin' with Ever's husband by one such as *you*, you self-righteous--ooo, darlin', I like arguin' with you more than I like arguin' with anybody, did you know that?  My case is just so hopeless--I'll never win an inch with you, never gain any ground, an' that's positively addictive.~
-@288  = ~Miss Linton, the apparence of that distinctly uncomfortable truth has not escaped me, I assure you.~
+@288  = ~Miss Linton, the appearance of that distinctly uncomfortable truth has not escaped me, I assure you.~
 @289  = ~Why, Keldorn, you ol' fox.  You do notice me, after all!~
 @290  = ~How you can possibly call that cobbled-together mask of opportunistic thinking and moral malnutrition that you wear upon your deceptively placid face a "code" escapes me, Miss Linton.  You may be fooling others when you speak about using guidelines to determine your courses of action, but you cannot truly be fooling yourself, as well?~
 @291  = ~And Keldorn pounces with a mighty roar!  I'd be a lioness in your pride any day, darlin'.~
 @292  = ~Linton--~
 @293  = ~Aww, don't get all sniffy, darlin'.  You know how much I like it when you get upset.  An' then I keep goadin' you.  An' then you get more upset.  An' I get more excited an' keep goadin' you...one of these days I'll wind up deader than last week's fish heads, and then I can't have any more fun.~
 @294  = ~I try not to pray fervently that Torm might one day grant me both reason and opportunity enough to make that the case, Miss Linton.~
-@295  = ~I'm touched an' honoured that I get under your skin so much, honey.  To answer your question, though, I do have a code.  Might be a little unstable an' a little opportunisitc, sure, but there are some things I'd never do and some things I'll always do, and that's good enough for me.  I know I'm not gonna be able to convince you, though, so maybe we'd better just drop this before that unholy rumblin' voice of yours puts me right outta my head again.~
+@295  = ~I'm touched an' honoured that I get under your skin so much, honey.  To answer your question, though, I do have a code.  Might be a little unstable an' a little opportunistic, sure, but there are some things I'd never do and some things I'll always do, and that's good enough for me.  I know I'm not gonna be able to convince you, though, so maybe we'd better just drop this before that unholy rumblin' voice of yours puts me right outta my head again.~
 @296  = ~Perhaps the wisest suggestion you've made in your entire wretched life, Linton.~
 @297  = ~Hey, Korgan, if you were a rock, what kind of rock would you be, d'ya think?~ [t#dac972]
 @298  = ~What kind o' rock?  What are ye goin' on about now?~
@@ -304,7 +304,7 @@
 @303  = ~D'yae know why I like ye, Linton?~ [t#dac972]
 @304  = ~Nary a clue, darlin'.  Hadn't known you did, actually.~
 @305  = ~Ye ain't dead yet, are ye, now?  If I didnae like ye, I'da already split you from crown tae tail an' had yer eyeballs fer jelly on me breakfast toast.  I like ye because yer a braw an' scrawny ol' whore an' yer just as brassy as ye please about it.  Ye'd lay down for somebody at night and slit their throat in the mornin', and if that's not a woman, I dinnae know what is.~
-@306  = ~Korgan, that's simultaeously the most unflattering summary of my character I've ever encountered and the most darlin' thing anyone has said to me this year.  An' you're a lousy, money-grubbin', cold-hearted, crazy bastard--an' you can take that as a compliment.~
+@306  = ~Korgan, that's simultaneously the most unflattering summary of my character I've ever encountered and the most darlin' thing anyone has said to me this year.  An' you're a lousy, money-grubbin', cold-hearted, crazy bastard--an' you can take that as a compliment.~
 @307  = ~I will indeed, ye gangly-limbed, brainless barn-harlot.~
 @308  = ~Be still, my heart.~
 @309  = ~Why the dickens d'ya use that silly thing, Korgan?~ [t#dac972]
