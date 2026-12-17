@@ -60,9 +60,9 @@ Dace is a slight, wiry woman with short brown hair and clothing of a decidedly n
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://spellhold-studios.github.io/readmes/dace-npc/dace.jpg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://spellhold-studios.github.io/readmes/dace-npc/dace.jpg" />
-  <img align="left" alt="Portrait" src="https://spellhold-studios.github.io/readmes/dace-npc/dace.jpg" height="260">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Spellhold-Studios/Spellhold-Studios.github.io/refs/heads/main/readmes/dace-npc/dace.jpg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Spellhold-Studios/Spellhold-Studios.github.io/refs/heads/main/readmes/dace-npc/dace.jpg" />
+  <img align="left" alt="Portrait" src="https://raw.githubusercontent.com/Spellhold-Studios/Spellhold-Studios.github.io/refs/heads/main/readmes/dace-npc/dace.jpg" height="260">
 </picture>
 
 |  Ability  | Score |
