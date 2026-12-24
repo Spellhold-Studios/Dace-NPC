@@ -59,6 +59,11 @@ LANGUAGE ~Russian (translation by Prostln)~
          ~dace/translations/english/setup.tra~
          ~dace/translations/russian/setup.tra~
 
+LANGUAGE ~Simplified Chinese (translation by DiabloIORI)~
+         ~schinese~
+         ~dace/translations/english/setup.tra~
+         ~dace/translations/schinese/setup.tra~
+
 // --------------------------------------------
 // Components
 // --------------------------------------------
