@@ -1141,7 +1141,7 @@ END
 
 
 //SOA INT 1
-IF ~Global("T#DaceIntTalks","GLOBAL",1)~ T#DI1_1
+IF ~Global("T#DaceIntTalks","GLOBAL",1) RealGlobalTimerExpired("T#DaceIntTalksTimer","GLOBAL")~ T#DI1_1
   SAY @360
   ++ @361 DO ~RealSetGlobalTimer("T#DaceIntTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceIntTalks","GLOBAL",1)~ + T#DI1_2
   ++ @362 DO ~RealSetGlobalTimer("T#DaceIntTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceIntTalks","GLOBAL",1)~ + T#DI1_2
@@ -1938,7 +1938,7 @@ END
 //ROM SOA 6 Paladin
 IF ~Global("T#DaceRomanceTalks","GLOBAL",11) Class(Player1,PALADIN_ALL)~ T#DI4pala_1
   SAY @668
-  ++ @669 + T#DI4pala_2
+  ++ @669 DO ~RealSetGlobalTimer("T#DaceRomanceTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceRomanceTalks","GLOBAL",1)~ + T#DI4pala_2
   ++ @670 DO ~RealSetGlobalTimer("T#DaceRomanceTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceRomanceTalks","GLOBAL",1)~ + T#DI4pala_2
   ++ @671 DO ~RealSetGlobalTimer("T#DaceRomanceTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceRomanceTalks","GLOBAL",1)~ + T#DI4pala_2
   ++ @672 DO ~RealSetGlobalTimer("T#DaceRomanceTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceRomanceTalks","GLOBAL",1)~ + T#DI4pala_2
@@ -1974,7 +1974,7 @@ END
 
 
 //ROM SOA 6 Mage
-IF ~Global("T#DaceRomanceTalks","GLOBAL",11) OR(6) Class(Player1,FIGHTER_MAGE_CLERIC) Class(Player1,MAGE_THIEF) Class(Player1,FIGHTER_MAGE) Class(Player1,MAGE_ALL) Class(Player1,SORCERER) Class(Player1,BARD_ALL)~ T#DI4mage_1
+IF ~Global("T#DaceRomanceTalks","GLOBAL",11) OR(7) Class(Player1,FIGHTER_MAGE_CLERIC) Class(Player1,MAGE_THIEF) Class(Player1,FIGHTER_MAGE) Class(Player1,MAGE_ALL) Class(Player1,SORCERER) Class(Player1,BARD_ALL) Class(Player1,21)~ T#DI4mage_1 // 21 = SHAMAN on EE, absent from classic CLASS.IDS
   SAY @686
   ++ @687 DO ~RealSetGlobalTimer("T#DaceRomanceTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceRomanceTalks","GLOBAL",1)~ + T#DI4mage_2
   ++ @688 DO ~RealSetGlobalTimer("T#DaceRomanceTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceRomanceTalks","GLOBAL",1)~ + T#DI4mage_2
@@ -2043,7 +2043,7 @@ IF ~~ T#DRS3g_2
   ++ @719 + T#DRS3g_3
   ++ @720 + T#DRS3g_4
   ++ @721 + T#DRS3g_5
-  ++ @722 + T#DRS3g_3
+  ++ @722 + T#DRS3g_6
 END
 
 IF ~~ T#DRS3g_3
@@ -2377,7 +2377,7 @@ END
 //SOA FRIEND 4 Paladin
 IF ~Global("T#DaceFriendTalks","GLOBAL",7) Class(Player1,PALADIN_ALL)~ T#DI4pala_1
   SAY @668
-  ++ @669 + T#DI4pala_2
+  ++ @669 DO ~RealSetGlobalTimer("T#DaceFriendTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceFriendTalks","GLOBAL",1)~ + T#DI4pala_2
   ++ @670 DO ~RealSetGlobalTimer("T#DaceFriendTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceFriendTalks","GLOBAL",1)~ + T#DI4pala_2
   ++ @671 DO ~RealSetGlobalTimer("T#DaceFriendTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceFriendTalks","GLOBAL",1)~ + T#DI4pala_2
   ++ @672 DO ~RealSetGlobalTimer("T#DaceFriendTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceFriendTalks","GLOBAL",1)~ + T#DI4pala_2
@@ -2385,10 +2385,10 @@ END
 
 IF ~~ T#DI4pala_2
   SAY @803
-  ++ @804 DO ~RealSetGlobalTimer("T#DaceIntTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceIntTalks","GLOBAL",1)~ + T#DI4pala_3
-  ++ @805 DO ~RealSetGlobalTimer("T#DaceIntTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceIntTalks","GLOBAL",1)~ + T#DI4pala_3
-  ++ @806 DO ~RealSetGlobalTimer("T#DaceIntTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceIntTalks","GLOBAL",1)~ + T#DI4pala_3
-  ++ @807 DO ~RealSetGlobalTimer("T#DaceIntTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceIntTalks","GLOBAL",1)~ + T#DI4pala_3
+  ++ @804 + T#DI4pala_3
+  ++ @805 + T#DI4pala_3
+  ++ @806 + T#DI4pala_3
+  ++ @807 + T#DI4pala_3
 END
 
 IF ~~ T#DI4pala_3
@@ -2491,7 +2491,7 @@ END
 
 
 //SOA FRIEND 4 Mage
-IF ~Global("T#DaceFriendTalks","GLOBAL",7) Class(Player1,MAGE_ALL)~ T#DI4mage_1
+IF ~Global("T#DaceFriendTalks","GLOBAL",7) OR(4) Class(Player1,MAGE_ALL) Class(Player1,SORCERER) Class(Player1,BARD_ALL) Class(Player1,21)~ T#DI4mage_1 // 21 = SHAMAN on EE, absent from classic CLASS.IDS
   SAY @686
   ++ @687 DO ~RealSetGlobalTimer("T#DaceFriendTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceFriendTalks","GLOBAL",1)~ + T#DI4mage_2
   ++ @688 DO ~RealSetGlobalTimer("T#DaceFriendTalksTimer","GLOBAL",2700) IncrementGlobal("T#DaceFriendTalks","GLOBAL",1)~ + T#DI4mage_2
@@ -3306,14 +3306,14 @@ END
 
 
 // Umar cabin(AR1102)
-IF ~Global("T#DaceJUmar","GLOBAL",1)~ T#DaceJUmar
+IF ~Global("T#DaceJUmar","GLOBAL",1) AreaCheck("AR1102") CombatCounter(0) !See([ENEMY])~ T#DaceJUmar
   SAY @1065
    IF ~~ DO ~IncrementGlobal("T#DaceJUmar","GLOBAL",1)~ EXIT
 END
 
 
 // Shadow dragon in amaunator temple(AR1402)
-IF ~Global("T#DaceJAma","GLOBAL",1)~ T#DaceJAma
+IF ~Global("T#DaceJAma","GLOBAL",1) AreaCheck("AR1402") CombatCounter(0) !See([ENEMY]) See("ShaDra01")~ T#DaceJAma
   SAY @1066
   IF ~~ DO ~IncrementGlobal("T#DaceJAma","GLOBAL",1)~ EXIT
 END
@@ -3520,7 +3520,7 @@ END
 // Dace Initiated Flirts
 // ---------------------------------------
 // Intermediate flirts
-IF ~Global("T#DaceTimeForFlirt","GLOBAL",1) GlobalGT("T#DaceIntTalks","GLOBAL",0) !Global("T#DaceFriendshipActive","GLOBAL",1) !Global("T#DaceRomanceActive","GLOBAL",2)~ T#DaceInit_IntFlirts
+IF ~Global("T#DaceTimeForFlirt","GLOBAL",1) GlobalGT("T#DaceIntTalks","GLOBAL",0) !Global("T#DaceFriendshipActive","GLOBAL",1) !Global("T#DaceRomanceActive","GLOBAL",2) !Global("T#DaceRomanceActive","GLOBAL",3)~ T#DaceInit_IntFlirts
   SAY @1118
   IF ~RandomNum(8,1)~ DO ~SetGlobal("T#DaceTimeForFlirt","GLOBAL",0) RealSetGlobalTimer("T#DaceFlirtTimer","GLOBAL",1800)~ + T#DaceInit_IntFlirts1
   IF ~RandomNum(8,2)~ DO ~SetGlobal("T#DaceTimeForFlirt","GLOBAL",0) RealSetGlobalTimer("T#DaceFlirtTimer","GLOBAL",1800)~ + T#DaceInit_IntFlirts5
@@ -3665,7 +3665,7 @@ END
 // ---------------------------------------------
 // Dace SoA Flirts
 // ---------------------------------------------
-IF ~IsGabber(Player1) CombatCounter(0) InParty("T#Dace") !StateCheck("T#Dace",CD_STATE_NOTVALID) GlobalGT("T#DaceSussTalks","GLOBAL",17) GlobalLT("T#DaceIntTalks","GLOBAL",25) !Global("T#DaceRomanceActive","GLOBAL",2) !Global("T#DaceFriendshipActive","GLOBAL",1)~ T#DaceFlirtsInt
+IF ~IsGabber(Player1) CombatCounter(0) InParty("T#Dace") !StateCheck("T#Dace",CD_STATE_NOTVALID) GlobalGT("T#DaceSussTalks","GLOBAL",17) GlobalLT("T#DaceIntTalks","GLOBAL",25) !Global("T#DaceRomanceActive","GLOBAL",2) !Global("T#DaceFriendshipActive","GLOBAL",1) !Global("T#DaceRomanceActive","GLOBAL",3)~ T#DaceFlirtsInt
   SAY @1158
   + ~RandomNum(5,1)~ + @1159 + T#DaceIntFlirt_hand1
   + ~RandomNum(5,2)~ + @1159 + T#DaceIntFlirt_hand2
@@ -3682,7 +3682,7 @@ IF ~IsGabber(Player1) CombatCounter(0) InParty("T#Dace") !StateCheck("T#Dace",CD
   + ~RandomNum(6,3)~ + @1161 + T#DaceIntFlirt_arm3
   + ~RandomNum(6,4)~ + @1161 + T#DaceIntFlirt_arm4
   + ~RandomNum(6,5)~ + @1161 + T#DaceIntFlirt_arm5
-  + ~RandomNum(6,6)~ + @1161 + T#DaceIntFlirt_arm5
+  + ~RandomNum(6,6)~ + @1161 + T#DaceIntFlirt_arm6
   + ~RandomNum(5,1)~ + @1162 + T#DaceIntFlirt_hug1
   + ~RandomNum(5,2)~ + @1162 + T#DaceIntFlirt_hug2
   + ~RandomNum(5,3)~ + @1162 + T#DaceIntFlirt_hug3
@@ -4505,7 +4505,7 @@ END
 
 IF ~~ T#DaceRomFlirt_end
   SAY @1368
-  IF ~~ DO ~SetGlobal("T#DaceRomance","GLOBAL",3)~ EXIT
+  IF ~~ DO ~SetGlobal("T#DaceRomanceActive","GLOBAL",3) SetGlobal("T#DaceEpi_dump","GLOBAL",1)~ EXIT
 END
 
 

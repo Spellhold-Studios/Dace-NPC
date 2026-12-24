@@ -68,6 +68,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !Dead("T#Dace")
@@ -84,6 +85,7 @@ END
 
 // Challenges triggering
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !Dead("T#Dace")
@@ -122,6 +124,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     !Dead("T#Dace")
     See(Player1)
@@ -155,6 +158,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     !Dead("T#Dace")
     See(Player1)
@@ -188,6 +192,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     !Dead("T#Dace")
     See(Player1)
@@ -221,6 +226,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     !Dead("T#Dace")
     See(Player1)
@@ -254,6 +260,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     !Dead("T#Dace")
     See(Player1)
@@ -287,6 +294,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     PartyRested()
     !Dead("T#Dace")
@@ -297,6 +305,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !Dead("T#Dace")
@@ -344,6 +353,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !Dead("T#Dace")
@@ -376,6 +386,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !Dead("T#Dace")
@@ -395,6 +406,18 @@ END
 // Dace ToB floating talks
 // ---------------------------------------------
 // Check talk (romance only)
+// Recover a dream-script start saved without a timer.
+IF
+    InParty(Myself)
+    !Dead("T#Dace")
+    Global("T#DaceRomanceActive","GLOBAL",2)
+    Global("T#DaceToBCheckTalk","GLOBAL",1)
+    Global("T#DaceToBCheckTalkTimer","GLOBAL",0)
+THEN
+  RESPONSE #100
+    RealSetGlobalTimer("T#DaceToBCheckTalkTimer","GLOBAL",900)
+END
+
 IF
     InParty(Myself)
     !Dead("T#Dace")
@@ -407,6 +430,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)
     !Dead("T#Dace")
@@ -422,6 +446,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     InParty(Myself)
     See(Player1)            
     !Dead("T#Dace")
@@ -559,6 +584,7 @@ THEN
 END
 
 IF
+    Global("T#DaceRomanceActive","GLOBAL",2)
     Global("T#DaceToBTimeForFlirt","GLOBAL",1)
     InParty(Myself)
     !Dead("T#Dace")
@@ -647,6 +673,7 @@ IF
     !StateCheck(Player1,CD_STATE_NOTVALID)
     CombatCounter(0)
     !See([ENEMY])
+    AreaCheck("AR6003")
     OR(6)
       Range("BAZEYE03",15)
       Range("BAZEYE04",15)
@@ -657,7 +684,7 @@ IF
     Global("T#DaceJToBEyes","GLOBAL",0)
 THEN
   RESPONSE #100
-    IncrementGlobal("T#DaceToBEyes","GLOBAL",1)
+    IncrementGlobal("T#DaceJToBEyes","GLOBAL",1)
 END
 
 IF
@@ -666,6 +693,9 @@ IF
     !Dead("T#Dace")
     !StateCheck(Myself,CD_STATE_NOTVALID)
     !StateCheck(Player1,CD_STATE_NOTVALID)
+    AreaCheck("AR6003")
+    CombatCounter(0)
+    !See([ENEMY])
     Global("T#DaceJToBEyes","GLOBAL",1)
 THEN
   RESPONSE #100
@@ -686,7 +716,7 @@ IF
     Global("T#DaceJToBSpiders","GLOBAL",0)
 THEN
   RESPONSE #100
-    IncrementGlobal("T#DaceToBSpiders","GLOBAL",1)
+    IncrementGlobal("T#DaceJToBSpiders","GLOBAL",1)
 END
 
 IF
@@ -695,6 +725,7 @@ IF
     !Dead("T#Dace")
     !StateCheck(Myself,CD_STATE_NOTVALID)
     !StateCheck(Player1,CD_STATE_NOTVALID)
+    AreaCheck("AR6103")
     Global("T#DaceJToBSpiders","GLOBAL",1)
 THEN
   RESPONSE #100
@@ -704,7 +735,6 @@ END
 
 IF
     InParty(Myself)
-    See(Player1)
     !Dead("T#Dace")
     Global("T#DaceJToBSpiders","GLOBAL",2)
     RealGlobalTimerExpired("T#DaceJToBSpidersTimer","GLOBAL")
@@ -726,11 +756,12 @@ IF
     !StateCheck(Player1,CD_STATE_NOTVALID)
     CombatCounter(0)
     !See([ENEMY])
-    See("SENLICH")
+    AreaCheck("AR6110")
+    Dead("SenLich")
     Global("T#DaceJToBLich","GLOBAL",0)
 THEN
   RESPONSE #100
-    IncrementGlobal("T#DaceToBLich","GLOBAL",1)
+    IncrementGlobal("T#DaceJToBLich","GLOBAL",1)
 END
 
 IF
@@ -739,43 +770,15 @@ IF
     !Dead("T#Dace")
     !StateCheck(Myself,CD_STATE_NOTVALID)
     !StateCheck(Player1,CD_STATE_NOTVALID)
+    AreaCheck("AR6110")
+    CombatCounter(0)
+    !See([ENEMY])
     Global("T#DaceJToBLich","GLOBAL",1)
 THEN
   RESPONSE #100
     MoveToObject(Player1)
     Dialogue(Player1)
 END
-
-
-// Sendai's Statues
-IF
-    InParty(Myself)
-    See(Player1)
-    !Dead("T#Dace")
-    !StateCheck(Myself,CD_STATE_NOTVALID)
-    !StateCheck(Player1,CD_STATE_NOTVALID)
-    CombatCounter(0)
-    !See([ENEMY])
-    Global("SendaiHostile","AR6108",1)
-    Global("T#DaceJToBSenStatues","GLOBAL",0)
-THEN
-  RESPONSE #100
-    IncrementGlobal("T#DaceToBSenStatues","GLOBAL",1)
-END
-
-IF
-    InParty(Myself)
-    See(Player1)
-    !Dead("T#Dace")
-    !StateCheck(Myself,CD_STATE_NOTVALID)
-    !StateCheck(Player1,CD_STATE_NOTVALID)
-    Global("T#DaceJToBSenStatues","GLOBAL",1)
-THEN
-  RESPONSE #100
-    MoveToObject(Player1)
-    Dialogue(Player1)
-END
-
 
 
 // ---------------------------------------------

@@ -4,7 +4,7 @@
 // Spawn Dace
 IF
     Global("T#DaceExists","GLOBAL",0)
-    LevelLT(Player1,440000)
+    XPLT(Player1,440000)
 THEN
   RESPONSE #100
     SetGlobal("T#DaceExists","GLOBAL",1)
@@ -13,7 +13,7 @@ END
 
 IF
     Global("T#DaceExists","GLOBAL",0)
-    LevelGT(Player1,439999)
+    XPGT(Player1,439999)
 THEN
   RESPONSE #100
     SetGlobal("T#DaceExists","GLOBAL",1)

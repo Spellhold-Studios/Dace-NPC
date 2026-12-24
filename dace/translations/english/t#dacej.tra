@@ -1,4 +1,4 @@
-@0    = ~Makes you wonder if everythin' they say about the Planes bein' exotic and exciting is true, or if everybody who lives there is acutally bored silly and has to spend most of their time moonin' around and thinkin' up riddles to use when baitin' mortals for kicks.~
+@0    = ~Makes you wonder if everythin' they say about the Planes bein' exotic and exciting is true, or if everybody who lives there is actually bored silly and has to spend most of their time moonin' around and thinkin' up riddles to use when baitin' mortals for kicks.~
 @1    = ~You would be surprised.~
 @2    = ~Well, <CHARNAME>, what now?  Feelin' overwhelmed?  I'm kidding!  Look, you've got a purpose to your wanderin', now.  And I'm good at finding people, so if findin' this friend of yours is what you want, then that's what we'll do.  C'mon, let's go bust some heads an' make some money.~
 @3    = ~What are ye waitin' for? I'm not gettin' paid by the hour, aye?~
@@ -236,7 +236,7 @@
 @235  = ~Why am I not surprised?~
 @236  = ~Don't worry, Linton.  I don't care what you choose to do or not do, provided you don't bring the city guard down on us.~
 @237  = ~Same here.  But let's not get too wild, all right?  We have things to do.~
-@238  = ~Well, allow me to register my disproval, in that case, but you're a valuable companion and I'll put up with your philosophies as long as they don't get the party in trouble.~
+@238  = ~Well, allow me to register my disapproval, in that case, but you're a valuable companion and I'll put up with your philosophies as long as they don't get the party in trouble.~
 @239  = ~Rules are necessary to the order of things, Dace.~
 @240  = ~I don't like your attitude, Linton.  Good and evil aside-law and order need to be upheld.~
 @241  = ~Yeah, well, don't you worry about me.  I'll keep my misdeeds from soilin' your name, an' leave the soilin' or polishin' of it up to you.~
@@ -246,7 +246,7 @@
 @245  = ~Yes, relatively well.~
 @246  = ~Quite.  And I'm very thankful for it.~
 @247  = ~Unfortunately, yes.  It comes in handy now and then, though.~
-@248  = ~Hmph.  My mother was a real stickler for education.  Nearly gave her apoleptic fits when I decided I didn't care about talkin' like a lady, but she made sure to pound plenty of nonsense into my head before I was old enough to help my father an' avoid her an' Ever and their incessant indoorsy readin'.~
+@248  = ~Hmph.  My mother was a real stickler for education.  Nearly gave her apoplectic fits when I decided I didn't care about talkin' like a lady, but she made sure to pound plenty of nonsense into my head before I was old enough to help my father an' avoid her an' Ever and their incessant indoorsy readin'.~
 @249  = ~She got it from her mother, see--Grandmother was a retired priestess of Oghma, of all joy-forsaken things, an' holidays at her estate were a real bundle of fun.  Very religious family, aside from my father, who just sorta kept his mouth shut as he loved my mother.~
 @250  = ~Suppose I have Aurelia to think for my philosophical streak, though, which is arguably useless and responsible for all the ideas of which she sure never approved of.  Still, that woman sure did have her head in the clouds-not at all practical, that was my father, again.  Know what Ever an' my names actually are?~
 @251  = ~Now that you've stopped for a breath, Linton, allow me to take this moment to tell you that I. Don't. Care.  Enough chatter.~
@@ -267,7 +267,7 @@
 @266  = ~Yeah, right, sounds like you were completely in the right to do everything you did.~
 @267  = ~What?  What happened?~
 @268  = ~You might be a fairly vile person, Linton.  I'm not sure yet, but it is definitely a possibility.~
-@269  = ~Ack, never mind, darlin'.  It's too embarassin'.  I was so damned young, too-only twenty-six an' pretty out-of-control.~
+@269  = ~Ack, never mind, darlin'.  It's too embarrassin'.  I was so damned young, too-only twenty-six an' pretty out-of-control.~
 @270  = ~Don't you worry, darlin'.  I might not be nicer, now, or more concerned with behavin' myself, but I am quite a bit mellower, an' growin' moreso the older an' lazier I get.  No need to watch your back around me.~
 @271  = ~Why do you keep all of us with you, <CHARNAME>?  I mean, is it for the help?  Because we give the illusion of minions?  Because you like us?  Or are we just meat shields?~ [t#dac109]
 @272  = ~For the help.  Everyone in the group has different necessary skills and strengths.~
@@ -393,7 +393,7 @@
 @392  = ~And this young fella, Dysse, well, he thinks in a new way.  Believes in talkin' his way out of things instead of fightin' sometimes, an' in preservin' civil order, an' in the good of the many bein' more important than the glory of one man's name.~
 @393  = ~Now, the goddess Lliira takes a look at the two of 'em and favours Dysse.  She thinks that Jax's way of thinkin' is too old-fashioned an' she prefers the order an' reason of Dysse's philosophy.  And, bein' a meddlin' goddess, she decides to make fun of Jax by touchin' him in the head.~
 @394  = ~Jax goes right outta his mind and falls on a flock of sheep, slaughterin' them as though he were some sort of vicious monster, believin' that they're former friends of his who betrayed him somehow.~
-@395  = ~When he realizes what he's done, though, he's powerfully embarrased, an' he sees that even the gods themselves are against his old ways of thinkin'.  So he kills himself.  And that's that.~
+@395  = ~When he realizes what he's done, though, he's powerfully embarrassed, an' he sees that even the gods themselves are against his old ways of thinkin'.  So he kills himself.  And that's that.~
 @396  = ~Wait, though, I think I know this story.  Doesn't Dysse see to it that Jax is given a proper burial, despite being an enemy of his?~
 @397  = ~What's your point, Linton?~
 @398  = ~An interesting story, I suppose.  What's your take on it.~
@@ -527,7 +527,7 @@
 @526  = ~I see.  Well, when put that way, I find the idea... almost disturbingly pragmatic, but acceptable.  Yes, Dace.  Let's.~
 @527  = ~Ugh, Dace, when you put it like that... I really don't care for the idea at all.  I guess I just have a different philosophy about it than you do.  Can't we just stay friends?~
 @528  = ~On further consideration, Dace, I'm going to have to turn you down.  Still friends?~
-@529  = ~Awww, for cryin' out loud, Ducky... what in the blue blazes d'ya want from me?  I told you I like you pretty damn well, and that I don't see that changin'.  Don't try any of that "undying love" nonsense on me, bucko... I'm too damn old and burnt-out to believe in it anymore, and I don't care if that's a cliché.~
+@529  = ~Awww, for cryin' out loud, Ducky... what in the blue blazes d'ya want from me?  I told you I like you pretty damn well, and that I don't see that changin'.  Don't try any of that "undying love" nonsense on me, bucko... I'm too damn old and burnt-out to believe in it anymore, and I don't care if that's a clichÃ©.~
 @530  = ~That's the way it is and that's all you're gettin' from me... and if you throw any promises or vows or moony phrases my way, I'll retract the offer!  I'm not askin' you to spend the rest of your damn life with me--I'm almost fifteen years older than you, honey, and I'm not stupid--I know you'll wind up findin' somebody younger, maybe sometime early next week.~
 @531  = ~ And that'll be fine!  I'm not tyin' you to me, sugar, I'm just askin' you to sleep with me. Now, are we doing this, or not?~
 @532  = ~If that's the case, then I have to say no, Dace.  I do believe in that stuff, and I believe that it's important.  We'll have to just stay friends, all right?~
@@ -562,7 +562,7 @@
 @561  = ~Silly Ducky... I slept just fine, and I'm not regretting anything in the least.  You're a helluva lot of fun and I like you a helluva lot and last night was fairly marvelous, frankly, and I'm feelin' pretty damn pleased with the state of things just now.~ [t#dac152]
 @562  = ~Right you are, Ducky.  Can't wait to see the looks on the faces of that pack of Damn Fools of yours... I know a few of 'em will just about have kittens when they figure out we're sleeping together.  Ha!~ [t#dac153]
 @563  = ~Ha!  Not a chance in hell, Ducky!  While I'm lookin' forward to seein' a few shocked faces when our beloved comrades figure out we're sleepin' together, I have a helluva lot too much pride to stay here canoodlin' with you until the cows come home.  Can you imagine how insufferably smug some of 'em would be?~ [t#dac154]
-@564  = ~No <PROSIRMAAM>, Ducky... but I swear by all the bacon in the Realms that I'll make it up to you tonight and all subsequent nights until you get sick of me or I kill you, all right?~ [t#dac155]
+@564  = ~No <PRO_SIRMAAM>, Ducky... but I swear by all the bacon in the Realms that I'll make it up to you tonight and all subsequent nights until you get sick of me or I kill you, all right?~ [t#dac155]
 @565  = ~You a city <PRO_MANWOMAN> or a country <PRO_MANWOMAN>, darlin'?~ [t#dac175]
 @566  = ~City, definitely.  Don't know how you could have possibly stood growing up on a farm.~
 @567  = ~I much prefer outdoors, open spaces, forests, that sort of thing.~
@@ -615,7 +615,7 @@
 @614  = ~Absolutely.  I would never have chosen this life for myself.  I just want it to be over so I can have a home I don't have to leave if I don't want to.~
 @615  = ~Now and then.  I don't mind it for now, but I want to settle down eventually.~
 @616  = ~Oh?  Well, you might change your tune when you get a little older. This is a hard road to travel.  I sure am tired of it. Ready to retire on a nice horse farm at the drop of a hat, that's me.~
-@617  = ~I'll still get the bug now and then, I'm sure, and will need to visit a city or go galavantin' about riskin' my neck, but for the most part, I just want to rest an' enjoy life without wonderin' if every day is the last day my scrawny neck will be attatched to the same hunk of flesh as my scrawny ass.~
+@617  = ~I'll still get the bug now and then, I'm sure, and will need to visit a city or go galavantin' about riskin' my neck, but for the most part, I just want to rest an' enjoy life without wonderin' if every day is the last day my scrawny neck will be attached to the same hunk of flesh as my scrawny ass.~
 @618  = ~Your horse farm, yes.  Is that something you can do alone?~
 @619  = ~Do you plan on going it alone, once you retire?~
 @620  = ~That's all very well and good, Linton, but are you going to be the world's only horse-farm-owning recluse?  Given your comments about love, it almost sounds as though you'll be glad to be by yourself once this is done.~
@@ -770,7 +770,7 @@ And then the toad did run away, and here Duck stands with us today!~ [t#dac186]
 @766  = ~You must have a better reason than that.  Didn't you have some traumatic childhood experience or something?~
 @767  = ~I think it's maybe the legs, too.  The legs plus the mandibles.  That's what really makes up the bulk of the problem.~
 @768  = ~And the little hairs.  They have little tiny hairs on 'em, did you know that?  You can see 'em sometimes, on the bigger ones.~
-@769  = ~And the spinerettes.  Somethin' very unnatural about spinneretes.~
+@769  = ~And the spinnerets.  Somethin' very unnatural about spinnerets.~
 @770  = ~Yeah, well, you'd better get over it.  We will likely be running into a lot more than a few field spiders on this journey, and I can't have you losing your head.~
 @771  = ~I see.  Well, try to keep the shrieking to a minimum next time, all right?~
 @772  = ~Perfectly understandable, sure, Linton.  Just don't lose your head, all right?~
@@ -844,7 +844,7 @@ And then the toad did run away, and here Duck stands with us today!~ [t#dac186]
 @840  = ~What about cleanin'?  Or cookin' dinner?  Or what if you have that thing happen where your hands are full and you're doin' something and then you need another hand to hold somethin' else?  Can you do that?  Or can you keep your robes outta your way when you're--well, you get the idea, I think.~
 @841  = ~Yes, Dace,  I can use my magic for some of those relatively inglorious things as well as for combat and challenges.~
 @842  = ~I can do nearly anything with magic that I put my mind to, Dace, but those things you're talking about are rather below my skills.  I'd feel strange using magic for them.~
-@843  = ~Linton, this is an utterly ridiculsou and undignified discussion and I'm quite through with it. ~
+@843  = ~Linton, this is an utterly ridiculous and undignified discussion and I'm quite through with it. ~
 @844  = ~I'm not going to discuss magic with you, of all people, Linton.  Keep your ignorance on this subject to yourself in the future.~
 @845  = ~Well, see?  *Now* I'm impressed.  Anyway, I was just pickin' your brain.  I like to hear what you have to say.  Every once in a great while, at least.~
 @846  = ~That's not usin' your noggin, doll.  If you can use your magic for things like that, it makes it all the more impressive.  In my mind, anyway.  I was just pickin' your brain.  I like to hear what you have to say.  Every once in a great while, at least.~
@@ -968,13 +968,13 @@ And then the toad did run away, and here Duck stands with us today!~ [t#dac186]
 @964  = ~Hey, Ducky, give me some money, will you?~ [t#dac202]
 @965  = ~I took some time about a month ago to put my ear to the ground an' I heard that Heart of Steel was goin' up for sale again-that's a horse, Ducky, and he happens to be the foundin' stud of my father's breedin' lines.  An' I've been thinking--I know you've kept me fed an' outfitted during this wild ride of yours, but I haven't asked you for much outside of that, and I was hopin' you'd just help me as a friend.~
 @966  = ~I'd like to write to Ever an' send some money and have her an' Luke buy me some land and Heart of Steel an' get started settin' me up with a farm of my own.  I'm not leavin' or anythin', not until this is all over, but it would be nice to know I had someplace to go to, and I've been wantin' this for a long time.~
-@967  = ~Wait--Everdine?  And Luke?  Why would they help you?~
+@967  = ~Wait--Everdeen?  And Luke?  Why would they help you?~
 @968  = ~You'd write to your sister and her husband for that?  You do remember that little thing that happened, don't you?~
 @969  = ~No, really, Dace.  Not  chance.~
 @970  = ~Take care of this on your own time, Linton, and with your own funds.  You've gotten your share of what we've earned and you're not getting any more from me.~
 @971  = ~Sure thing, Dace.  How much do you need?~
 @972  = ~Hey, Ducky, shut the hell up and hear me out! I took some time about a month ago to put my ear to the ground an' I heard that Heart of Steel was goin' up for sale again--that's a horse, Ducky, and he happens to be the foundin' stud of my father's breedin' lines.  An' I've been thinking--I know you've kept me fed an' outfitted during this wild ride of yours, but I haven't asked you for much outside of that, and I was hopin' you'd just help me as a friend.~
-@973  = ~Wait-Everdine?  And Luke?  Why would they help you?~
+@973  = ~Wait-Everdeen?  And Luke?  Why would they help you?~
 @974  = ~Don't think for a second I don't remember the circumstances under which I left, darlin'.  But Ever's still my sister, and Luke's still a trustworthy fella and good at hagglin', an' I know that I can depend on 'em if I ask 'em to do this.~
 @975  = ~Ever's been so keen to see me since my mother told me to leave-she was just as mad as hell when it first happened but we are still sisters, an' she knows there wasn't really anythin' between Luke and I.  She'll get the letter an' do right by me-probably won't tell Aurelia an' will probably make sure I get set up on a piece of land that's fairly far from her precious husband, but she'll do right by me.~
 @976  = ~If you say so.  How much do you need?~
@@ -1012,12 +1012,12 @@ And then the toad did run away, and here Duck stands with us today!~ [t#dac186]
 @1008 = ~Linton, look at me.  Sugar and kittens?  You are joking, right?  Poorly?~
 @1009 = ~Well, of course I was, silly!  You should've guessed that.~
 @1010 = ~Good for you.  I was, too.  It was Ever who was the sugary-kitteny one.  An' look where she ended up, compared to the fun we're havin'!~
-@1011 = ~Ugh.  Lookit that, honey.  You got a genuine shudder outta me.  Good thing I have the power of sarcasam with which to resist your insidious sweetness.  Oh, well.  I like you all right, just the same.~
+@1011 = ~Ugh.  Lookit that, honey.  You got a genuine shudder outta me.  Good thing I have the power of sarcasm with which to resist your insidious sweetness.  Oh, well.  I like you all right, just the same.~
 @1012 = ~Yeah, normal.  Aside from bein' Bhaalspawn an' all that.  Little Miss Average, ha!  Bet you were a charmer, though.~
 @1013 = ~C'mon, it wasn't that bad a joke.  You hafta admit, the idea of you as a sugar an' kittens little girl is pretty damn precious.  Makes me laugh, anyway.~
 @1014 = ~Yeah, guess so.  I thought you maybe had gotten a serious head wound at some point an' switched over, or somethin'.  Was givin' you the benefit of the doubt, see.  Ah, well, I like you all right, anyway.~
 @1015 = ~I've been wonderin', lookin' around at the group.  Bein' a man, d'ya find you make friends more easily with other men or with women?~ [t#dac262]
-@1016 = ~Other men, hands down.  I can't understand women for the life of me, and I don't ususally do well in friendships with them.~
+@1016 = ~Other men, hands down.  I can't understand women for the life of me, and I don't usually do well in friendships with them.~
 @1017 = ~With women, I think.  I get along all right with men, but I find it easier to have friendships with women.~
 @1018 = ~Interesting question, but I think I have an equal chance of becoming friends with both men and women.  It's more the personality that decides it.~
 @1019 = ~Friendships?  Waste of time.  I can form useful working relationships with whoever I need to, but that's about it.~
@@ -1026,7 +1026,7 @@ And then the toad did run away, and here Duck stands with us today!~ [t#dac186]
 @1022 = ~Really?  That's a nice thought.  Don't know that I buy it--most women are trouble, if you ask me.  But I suppose I can get on all right with all sorts of people--yeah, maybe it is more about personality.  Thanks for indulgin' my curiosity, darlin'.~
 @1023 = ~Awww, c'mon!  Even prickly ol' Dacian Jean has the occasional friendship.  It's not a plague, y'know--it's just havin' fun with somebody more than you get irritated by 'em.  Keep an open mind, all right?~
 @1024 = ~I've been wonderin', lookin' around the group.  Bein' a woman, d'ya find you make friends more easily with other women or with men?~ [t#dac263]
-@1025 = ~Other women, hands down.  I can't understand men for the life of me, and I don't ususally do well in friendships with them.~
+@1025 = ~Other women, hands down.  I can't understand men for the life of me, and I don't usually do well in friendships with them.~
 @1026 = ~With men, I think.  I get along all right with other women, but I find it easier to have friendships with men.~
 @1027 = ~Yeah, I don't understand women.  Pack of ninnies, for the most part.  I get along better with men, too.  Still, you seem to do all right with most people, men an' women.~
 @1028 = ~You follow in the hopes of retrieving something dear to you. I say that the longer you keep this up, the more you will lose.~
@@ -1221,7 +1221,7 @@ And gather to me all blood and bone.~ [t#dac783]
 @1192 = ~Well, if that's the case, I'm not the one you oughta be talkin' to.  Go an' talk to him about it.  "That incident," as you call it, was a fun, essentially meaningless, one-time-thing.  I'm not competition, if that's your issue.  So hash this out with him an' leave me out of it.~
 @1193 = ~Is that so?  Well, nice as that may be, honey--and understand I'm not comin' down on one side or the other, given such a rhetorical situation--you've got no control over what I choose to do until you ask for it an' I freely give it.  And now is not the time for such askin'.  And, even if it were, it isn't fair to bring up things that already happened, even if they did put you in a snit at the time.  Done is done--it was one time, it didn't mean anythin', it was fun, and I won't be made to feel guilty for it.  Now, we are very done with this rather uncomfortable line of talkin' for now, darlin'.~
 @1194 = ~So you say.  But Edwin and I are just fine--we're not agonizin' over it or fixatin' on it.  It happened.  Once.  It was fun.  It was casual.  End of story.  Really, honey, mind your own beeswax and stop fussin'.  You don't have to take a casual attitude about it if you don't want to, but don't go harpin' on people who choose to do so.~
-@1195 = ~Absolute stuff an' nonsense.  There's no silly drama involved an' I'd hazard a guess that most of your Damn Fools just find the whole thing funny.  Nobody's fightin' about this an' nobody else has come to me with a complaint.  For cryin' out loud, darlin'--you have a pack of adult people here, travelin' together an' sharin' a dangerous, life-or-death existance.  Everybody could very well be sleepin' with everybody else--it'd only be natural--so don't get your gear in a twist over one silly little "incident" between two of your group members.  Start worryin' when drama starts--until then, lighten up.~
+@1195 = ~Absolute stuff an' nonsense.  There's no silly drama involved an' I'd hazard a guess that most of your Damn Fools just find the whole thing funny.  Nobody's fightin' about this an' nobody else has come to me with a complaint.  For cryin' out loud, darlin'--you have a pack of adult people here, travelin' together an' sharin' a dangerous, life-or-death existence.  Everybody could very well be sleepin' with everybody else--it'd only be natural--so don't get your gear in a twist over one silly little "incident" between two of your group members.  Start worryin' when drama starts--until then, lighten up.~
 @1196 = ~Opinion noted, darlin'.  My advice would just be for you to stop thinkin' about it, if it bothers you so damn much.  I sincerely doubt it will happen again, so just relax.~
 @1197 = ~I feel very strongly for Anomen.~
 @1198 = ~It's just absolutely disgusting, Dace.  Really, really disgusting. I mean...ANOMEN?~
@@ -1249,7 +1249,7 @@ And gather to me all blood and bone.~ [t#dac783]
 @1220 = ~(You're able to come up behind her and you ruffle her short, thick, dark hair enthusiastically.)~
 @1221 = ~Ugh, Ducky... we've been traveling for days.  Your hands are filthy and my hair is oily.  What could you possibly be doing, touching it?  Go paw at somebody else, please.~
 @1222 = ~(She sighs as you reach out to lay  your hand in her soft hair, but doesn't move away.)~
-@1223 = ~Bow-wow.  Come on, <CHAR>, I may be a Damn Fool, but I'm not your own personal puppy.  Are you done, now?~
+@1223 = ~Bow-wow.  Come on, <CHARNAME>, I may be a Damn Fool, but I'm not your own personal puppy.  Are you done, now?~
 @1224 = ~(Dace is crouching down, digging something out of her pack.  You move behind her and place both of your hands on her scalp, burying your fingers in her hair, which you suspect she is more fond of and vain about than she lets on.  She stops what she is doing and allows you to run your fingers in little circles on her head for a moment before pulling away with a little "harrumph" noise, but she doesn't look entirely displeased as she goes back to her rummaging.)~
 @1225 = ~See, this is why I need to start wearing a hat, or a helmet, or something.  To minimize random hair-touching incidents.  Or maybe an ioun stone with little razor blades embedded in it, moving really fast around my head... that'd settle your hash, Ducky... oh, yes-indeed-it-would.~ [t#dac701]
 @1226 = ~What in the blazes!  Unhand me, you cad, or feel the ferocious bite of Hellcat!  Or the ferocious poke of my finger, anyway... ~ [t#dac702]
@@ -1258,7 +1258,7 @@ And gather to me all blood and bone.~ [t#dac783]
 @1229 = ~Nuh-uh.  Not unless you're bleeding profusely as I help you stagger off somewhere to die.  That's when arms can go around Daces.  As that isn't the case, however, I suggest you pack it in.~
 @1230 = ~This is so impractical, Ducky, that I can hardly express it.  With my armour on, you can hardly be comfortable, reachin' round my shoulders like that, and we're both so laden with gear that we're not even really touching.  In fact, our respective bundles of gear are gettin' tangled and knocked around.  While I appreciate the "We're-All-Family-Here" companionly gesture, I'd really rather just walk in a nice, straight line on my own.~
 @1231 = ~(She stiffens as you put your arm around her waist, and her eyes narrow, her voice going strangely flat.)~
-@1232 = ~Move that off me, <CHAR>.  Now.  Or I'll break it.~
+@1232 = ~Move that off me, <CHARNAME>.  Now.  Or I'll break it.~
 @1233 = ~(You wait for a moment when Dace has let her guard down and move towards her for a hug.  She raises one eyebrow and remains where she is, her face expressionless, her arms at her sides, as you hug her quickly and let go.)~
 @1234 = ~Whee.~
 @1235 = ~(You catch Dace's eye and hold out your arms to her, tilting your head and inviting her nonverbally into your waiting hug.~
@@ -1298,7 +1298,7 @@ And gather to me all blood and bone.~ [t#dac783]
 @1269 = ~Can't complain, Ducky... and if I could, it wouldn't help, anyway.~
 @1270 = ~Just enjoyin' the delightful cavalcade of merriment that is your life, darlin'.  Why, did I look less-than-chipper for a minute there?~
 @1271 = ~Mrf.  I dunno, Ducky.  Feelin' a little down today, actually.  Don't feel like talking about it, though.~
-@1272 = ~Absolutely burstin' with boundless enthusiasam.~ [t#dac709]
+@1272 = ~Absolutely burstin' with boundless enthusiasm.~ [t#dac709]
 @1273 = ~Fine.  I'll tell you when I'm not, Ducky, and loudly.  Now, less yakkin' and more marchin'.~
 @1274 = ~Oh, for cryin' out... Ducky, honey, sugar, darlin'... you're draggin' me over all of known creation, chasin' after crazy mages and little not-quite-sisters, with your  pack of clinging, needy "allies" and your even bigger pack of ravening, colourful, deadly enemies following all the way.  So, Ducky, honey, sugar, darlin'... let's just say that I'm As Dandy As Can Be and leave it at that, shall we?~
 @1275 = ~Doin' all right, actually, Ducky-Of-Mine.  Discoverin' that I'm actually pretty damned glad to be with you, all things considered.  Fancy that.~
@@ -1349,12 +1349,12 @@ And gather to me all blood and bone.~ [t#dac783]
 @1320 = ~See somethin' you like, Ducky?~ [t#dac721]
 @1321 = ~(You turn to Dace and find that she is already looking at you, her expression oddly sad.  She half-smiles as your eyes meet, shrugging a little.)~
 @1322 = ~Sorry, darlin'... I was just thinkin' about how nothin' good ever seems to last.~ [t#dac722]
-@1323 = ~(Dace is busy with a crossbow as you focus your attention on her, giving you an opportunity to consider her surreptitiously.  Things are strangely ambiguous between the two of you--despite being physically intimate and sharing the burdens of your travels, Dace often acts strangely to you.  She seems to run hot and cold, sometimes seeming almost desperately grateful for your affection and other times seeming to resent it.  She says strange things, too, sometimes, be it the occasional threat or some blackly cynical proclimation on the likely bleakness of your mutual future.  All that comes of studying her and thinking on this is further confusion, and you turn away.~
+@1323 = ~(Dace is busy with a crossbow as you focus your attention on her, giving you an opportunity to consider her surreptitiously.  Things are strangely ambiguous between the two of you--despite being physically intimate and sharing the burdens of your travels, Dace often acts strangely to you.  She seems to run hot and cold, sometimes seeming almost desperately grateful for your affection and other times seeming to resent it.  She says strange things, too, sometimes, be it the occasional threat or some blackly cynical proclamation on the likely bleakness of your mutual future.  All that comes of studying her and thinking on this is further confusion, and you turn away.~
 @1324 = ~(You look over at Dace to find her verbally baiting another one of your traveling companions, as she so often does.  Her face is very grave and her slightly lilting contralto voice is perfectly serious, but the subject matter being "discussed" is patently ridiculous, as usual, and her dark eyes are practically dancing with slightly malicious glee as she continues her tireless onslaught. She catches you looking and flashes you a grin before turning back to the matter at hand.)~
 @1325 = ~(Dace is idly humming, as she occasionally does.  When she sees you looking at her, she winks and raises her voice slightly, singing a few sarcastic bars for your benefit.
 A few more days for to tote the weary load, No matter 'twill never be light.)~
 @1326 = ~(You reach over and fondly ruffle Dace's short, dark hair, and she grins at you, sticking her tongue out for a moment before composing her face again.)~
-@1327 = ~(You stroke Dace's hair and run your thumb quickly down your cheek, and she meets your eyes with an expression of uncharactaristic tenderness before looking away.)~
+@1327 = ~(You stroke Dace's hair and run your thumb quickly down your cheek, and she meets your eyes with an expression of uncharacteristic tenderness before looking away.)~
 @1328 = ~Hey!  That's an artfully composed mess, you know.  Now you've gone and ruined it... ~ [t#dac723]
 @1329 = ~(You bury your fingers in Dace's hair and tighten your grip, pulling steadily and watching her expression.  She closes her eyes quickly and squeezes them, emitting a muffled growl before jerking her head away violently and shooting you an inscrutable look.)~
 @1330 = ~(You put both your hands in Dace's hair and move your fingers around in firm, small circles.)~
@@ -1367,7 +1367,7 @@ A few more days for to tote the weary load, No matter 'twill never be light.)~
 @1337 = ~Nice try, Ducky.  Very smooth.~ [t#dac724]
 @1338 = ~(Dace allows you to hold and examine Hellcat with mock reluctance, but takes care to watch you closely.  You hand the sword back and she sheathes it with a grin.)~
 @1339 = ~Not the prettiest and not the most powerful sword in the Realms, my Hellcat, but she definitely has a suitably pretentious name and she makes me feel scads better, anyway.  We've been together a fairly long piece, now.~
-@1340 = ~(You ask Dace if you can have her sword for a moment, always curious as to what exactly she sees in it that makes her so very fond of it.  You suspect it is simply emotional attatchment, as it would be rather like Dace to get more attatched to a sword than she does most people.  She shakes her head, though.)~
+@1340 = ~(You ask Dace if you can have her sword for a moment, always curious as to what exactly she sees in it that makes her so very fond of it.  You suspect it is simply emotional attachment, as it would be rather like Dace to get more attached to a sword than she does most people.  She shakes her head, though.)~
 @1341 = ~Nope.  Sorry, Ducky, but it's for your own safety.  Anyone who touches Hellcat will eventually die.~
 @1342 = ~(She sees you draw your hand back and leaps aside, casting you a murderous look.)~
 @1343 = ~Where was that hand headed, Ducky?  Better not have been headed towards where it looked like it was headed... ~
@@ -1393,7 +1393,7 @@ A few more days for to tote the weary load, No matter 'twill never be light.)~
 @1363 = ~Well, I'll be damned if that doesn't make this sloggin' along just a little easier, darlin'.  Nice to have somethin' so mysteriously pleasant to ponder for the rest of the day.~
 @1364 = ~Oh?  Tell you what, Ducky... you come over here and whisper it to me right now, and then I'll announce it to the group and we'll decide how marvelous your idea really is.  Helps to have more opinions, you know.~
 @1365 = ~Your sayin' things like that makes me awfully suspicious, Ducky.  You're a sweet kid, and I trust you, an' all... but sometimes you make me a trifle afraid that you're goin' to get a little too exotic one night and I'll wind up with a broken hip.  That happens to old women, you know.~
-@1366 = ~I can tell you with no hesitation that I absolutely cannot wait, Ducky.  Really.  Listen, my voice is even utterly devoid of sarcasam.  Look at the terrible power you have over me... might just be the death of me, blast it all.~
+@1366 = ~I can tell you with no hesitation that I absolutely cannot wait, Ducky.  Really.  Listen, my voice is even utterly devoid of sarcasm.  Look at the terrible power you have over me... might just be the death of me, blast it all.~
 @1367 = ~Did you want me to be of any use to you today, Ducky, or did you want me to be a distracted mess?  Because you are our leader, you know, and you have to keep these considerations in mind when gettin' me all worked up by sayin' things like that... ~ [t#dac737]
 @1368 = ~I see.  Well.  We had some good times, didn't we?  Damn shame you couldn't have told me sooner than this... I gave you plenty of chances... and it wouldn't have hurt so much. I'm more wounded just now than angry, I guess... I'm sure that'll change once the shock wears off. I just... gambled so much on... never mind.  I told you I'd see this through, and I won't go back on that now, not unless you ask me to leave.  But... you'd maybe better leave me alone for awhile.  Let me lick my wounded pride, you know?~ [t#dac738]
 
@@ -1421,7 +1421,7 @@ A few more days for to tote the weary load, No matter 'twill never be light.)~
 @2021   = ~Glad to have you back, Dace. Are you all right?~
 @2022   = ~Taking it in stride as usual, Linton?~
 @2023   = ~Dace! I was so worried about you! Are you all right? I'm so sorry that happened--this is all my fault!~
-@2024   = ~Gods, Linton, the trouble I go through for you. Remind me why I think your'e worth it...?~
+@2024   = ~Gods, Linton, the trouble I go through for you. Remind me why I think you're worth it...?~
 @2025   = ~Ehhh, sure. "All right" is a fair enough assessment, I guess. Feel like I could sleep for about a week, though. I'm glad to *be* back. Thanks for the save, Ducky, darlin'. I promise I didn't want to tear your throat out right down to the very bottom of my heart, or anythin'. Just seemed like best possible thing to do just then, y'see... I wasn't thinkin' straight--Bodhi was right behind my eyes, tellin' me what to do an' I could try an' fight, but it didn't do any good. An' lookit you, enough spine to kill ol' Miss Linton. Thank you, really.~ [t#dac297]
 @2026   = ~Still, Dace, I feel bad about this. Like it was maybe my fault she captured you and did that to you.~
 @2027   = ~Sorry about this, Linton. I'll try not to let it happen again.~
